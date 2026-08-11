@@ -1,0 +1,5 @@
+{
+  "_comment": "Copiar este archivo a telegram-config.local.json (NO se sube a git) y completar con el bot real. Crear el bot con @BotFather en Telegram; chatId es el ID del chat/grupo/canal donde debe llegar cada comprobante. También se puede configurar por variables de entorno TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID en ecosystem.config.js en vez de este archivo (si están seteadas, tienen prioridad).",
+  "botToken": "PUT_NEW_BOT_TOKEN_HERE",
+  "chatId": "PUT_CHAT_ID_HERE"
+}
